@@ -3,8 +3,8 @@
 /* [KB:JS helpers] Namespace, element builder, random numbers, small maths */
 const NN = window.NN = {models:[], algos:[], _id:0};
 const $ = (s,r)=> (r||document).querySelector(s);
-NN.KB = 'https://claude.ai/artifact/JohVhi37Mfj7Wyx5Ao1drA';
-NN.NEXT = 'https://claude.ai/artifact/Uv9VcKpt8Bha11Atk9HNQX';
+NN.KB = '../index.html';
+NN.NEXT = '../explorer/index.html';
 
 function h(tag, attrs){
   const e = document.createElement(tag);

@@ -3,7 +3,7 @@
 /* [KB:JS helpers] Namespace, element builder, random numbers, small maths */
 const NN = window.NN = {models:[], algos:[], _id:0};
 const $ = (s,r)=> (r||document).querySelector(s);
-NN.KB = 'https://claude.ai/artifact/JohVhi37Mfj7Wyx5Ao1drA';
+NN.KB = '../index.html';
 
 function h(tag, attrs){
   const e = document.createElement(tag);
@@ -113,7 +113,7 @@ function showHome(){
     h('div',{class:'meta'},h('span',null,'AI Knowledge Base / Extension'),h('span',null,NN.chapters.length+' chapters · '+NN.ACTS.length+' acts')),
     h('h1',{html:'Neural networks <span class="m">step by step</span>'}),
     h('p',{class:'lede'},'From one neuron to today’s agents. Every chapter is a small machine that runs by itself: a formula, a picture that moves, and controls to take over.'),
-    h('div',{class:'btns'}, h('a',{class:'btn main xbox',href:'#'+NN.chapters[0].id,'data-x':'1'},'Start at 01 →',...xc()), h('a',{class:'btn xbox',href:'https://claude.ai/artifact/2s2MMTraMLvkPQXs4BC3kZ'},'New to statistics? Start with Act 0',...xc()), h('a',{class:'btn xbox',href:NN.KB},'Back to the knowledge base',...xc())));
+    h('div',{class:'btns'}, h('a',{class:'btn main xbox',href:'#'+NN.chapters[0].id,'data-x':'1'},'Start at 01 →',...xc()), h('a',{class:'btn xbox',href:'../act-0/index.html'},'New to statistics? Start with Act 0',...xc()), h('a',{class:'btn xbox',href:NN.KB},'Back to the knowledge base',...xc())));
   wrap.append(hero);
   const head=h('div',{class:'idx-head'},h('h2',{class:'big'},'The path'));
   const ctl=h('div',{class:'ctl-row'}); head.append(ctl); wrap.append(head);

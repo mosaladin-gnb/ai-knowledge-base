@@ -30,8 +30,7 @@ A self-contained teaching site about how AI works, from the first artificial neu
    ├─ fx.js
    ├─ scenes-a1.js  scenes-a2.js  ← algorithm scenes
    ├─ scenes-m1.js  scenes-m2.js  ← model scenes
-   ├─ scenes-new.js               ← later scenes (neuron, activations, loss, embeddings, dropout,
-                                    decoding, agent loop, diffusion)
+   ├─ scenes-new.js               ← later scenes (neuron, activations, loss, embeddings, dropout, decoding, agent loop, diffusion)
    ├─ order.js                    ← the 8 acts and the chapter order
    └─ content.js                  ← per-chapter notes: idea, story, before/after, formula reading
 ```
@@ -71,7 +70,9 @@ Rename the knowledge base files however you like. Only the links between them (s
 - **Companions → everything:** the `AI KB ▾` menu in each header.
 - **Deep links:** `#chapter-id` opens one companion chapter directly, for example `explorer/#backpropagation` or `act-0/#bayes`.
 
-The links currently point to the published claude.ai pages. To make the repository fully self-contained, replace each `https://claude.ai/artifact/…` address with the matching relative path from section 1. The table in section 7 lists them.
+All links between pages are **relative paths** (for example `../act-0/index.html#bayes`), so the repository works on its own on GitHub Pages or from a local folder. Keep the folder layout from section 1, or the links will break. The published claude.ai addresses are listed in section 7 for reference only.
+
+**Simplified ideas** is added by hand as `chapters/simplified-ideas.html`. If you download it from claude.ai, its own links still point to claude.ai. Replace each address in it with the matching path from section 7.
 
 ---
 
