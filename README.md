@@ -30,7 +30,8 @@ A self-contained teaching site about how AI works, from the first artificial neu
    ├─ fx.js
    ├─ scenes-a1.js  scenes-a2.js  ← algorithm scenes
    ├─ scenes-m1.js  scenes-m2.js  ← model scenes
-   ├─ scenes-new.js               ← later scenes (neuron, activations, loss, embeddings, dropout, decoding, agent loop, diffusion)
+   ├─ scenes-new.js               ← later scenes (neuron, activations, loss, embeddings, dropout,
+                                    decoding, agent loop, diffusion)
    ├─ order.js                    ← the 8 acts and the chapter order
    └─ content.js                  ← per-chapter notes: idea, story, before/after, formula reading
 ```
